@@ -5,6 +5,7 @@ This project implements a Peer-to-Peer (P2P) file-sharing system using REST APIs
 Architecture
 PServidor (Server Module): Hosts multiple microservices for file management and peer discovery.
 PCliente (Client Module): A console-based client interface for interacting with the network.
+![](Arquitectura.png)
 
 Features
 Implemented a P2P file sharing system with microservices architecture supporting file listing, upload, download, and dummy services for distributed file sharing.
